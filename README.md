@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/heroi.svg" width="100%" alt="Noir. Sua tela e sua câmera, quase sem atraso. Roda no macOS e no Windows.">
+  <img src="docs/heroi.svg" width="100%" alt="Noir S.L.T. Sua tela e sua câmera, quase sem atraso. Roda no macOS e no Windows.">
 </p>
 
 <br>
@@ -10,7 +10,7 @@
   <a href="https://github.com/licasmp4/Noir-downloads/releases/download/windows/Noir-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-windows-escuro.svg"><img src="docs/baixar-windows-claro.svg" width="300" alt="Baixar para Windows"></picture></a>
 </p>
 
-<p align="center"><sub>De graça, sem conta e sem cartão. &nbsp;·&nbsp; <a href="https://noir-signal.lucasgluiz-9.workers.dev">Site do Noir</a></sub></p>
+<p align="center"><sub>De graça, sem conta e sem cartão. No Android, por enquanto só a música: <a href="https://github.com/licasmp4/Noir-downloads/releases/download/android/Noir-SLT.apk">baixar o APK</a>. &nbsp;·&nbsp; <a href="https://noir-signal.lucasgluiz-9.workers.dev">Site do Noir</a></sub></p>
 
 <br>
 
