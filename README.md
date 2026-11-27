@@ -15,102 +15,80 @@
 <br>
 
 <p align="center">
-  <img src="docs/img/layouts.webp" width="100%" alt="A aba Minha transmissão: ao vivo, três amigos vendo, e a câmera mudando de canto, virando quadrada, lado a lado e em destaque.">
+  <img src="docs/img/n-inicio.jpg" width="100%" alt="O Início do Noir: a capa da música tocando bem grande, o boa tarde, os botões Transmitir e Ouvir junto, os amigos ao vivo e o café.">
 </p>
-
-<p align="center"><sub>Sua tela, sua câmera e os amigos vendo ao vivo. A câmera muda de jeito sem parar a transmissão.</sub></p>
-
+<p align="center"><sub>O Início: a música tocando em tamanho de capa de disco, quem está ao vivo agora e os dois caminhos, Transmitir e Ouvir junto.</sub></p>
 <br>
 
 <h2 align="center">Três passos e pronto.</h2>
-
 <br>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="docs/passos-escuro.svg"><img src="docs/passos-claro.svg" width="100%" alt="1. Crie uma sala. 2. Mande o código. 3. Seu amigo cola o código e entra, sem VPN e sem abrir porta no modem."></picture>
 </p>
-
-<p align="center">
-  <img src="docs/img/codigo.webp" width="100%" alt="Entrando numa sala: o código NOIR colado e a sala abrindo.">
-</p>
-
 <br>
 
-<h2 align="center">A tela inteira ou só o jogo.</h2>
-
-<p align="center">A tela inteira ou uma janela. As janelas abertas aparecem numa fileira com o ícone de cada app: arraste pro lado e clique na sua. Escolheu o jogo? Só ele vai pros amigos, e o Discord fica de fora.</p>
-
-<p align="center">
-  <img src="docs/img/transmitir.jpg" width="100%" alt="Transmitir no Noir: a prévia da tela inteira, Tela 1 e Tela 2 e o botão vermelho Começar a transmitir.">
-</p>
-
-<br>
-
-<h2 align="center">A sala dos amigos.</h2>
-
-<p align="center">
-  <img src="docs/img/sala.jpg" width="100%" alt="A sala com três amigos ao vivo: a tela do Breno, a câmera do Gui e o filme da Ana Clara.">
-</p>
-
-<p align="center"><sub>A tela e a câmera de cada um, e janelinhas que flutuam por cima do jogo. A sala pode ser privada: quem chega bate na porta.</sub></p>
-
+<h2 align="center">Escolha o que mostrar.</h2>
+<p align="center">As telas e as janelas abertas ficam numa vitrine: a do meio é a que vai. A resolução e o fps ficam ali mesmo, de 720p a 4K e de 30 a 120 fps, ou no Auto. Ver todas abre tudo em cartões grandes.</p>
 <br>
 
 <p align="center">
-  <img src="docs/img/assistindo.jpg" width="100%" alt="Assistindo a tela do Breno em tela cheia, com as mensagens do chat e a foto de cada amigo no canto.">
+  <img src="docs/img/n-transmitir.jpg" width="100%" alt="A tela Transmitir: a vitrine de telas e janelas, o botão vermelho Começar a transmitir, Só a câmera e as fichas de resolução e fps.">
 </p>
-
-<p align="center"><sub>Assistindo um amigo: as mensagens chegam em vidro, com a foto de quem mandou. Enter responde sem sair da tela.</sub></p>
-
 <br>
 
-<table>
-<tr>
-<td width="50%"><img src="docs/img/status.jpg" width="100%" alt="O cartão do perfil com os quatro status."></td>
-<td width="50%"><img src="docs/img/chat.jpg" width="100%" alt="Mensagens do chat por cima da tela de um amigo, cada uma com a foto de quem mandou."></td>
-</tr>
-<tr>
-<td align="center"><sub><b>Status com um clique.</b> Disponível, Jogando, Ausente ou Não perturbe. Os amigos veem a bolinha na sua foto na hora.</sub></td>
-<td align="center"><sub><b>Chat com as fotos.</b> Mensagens da mesma pessoa se juntam e somem sozinhas.</sub></td>
-</tr>
-</table>
-
+<h2 align="center">Todo mundo ao vivo.</h2>
+<p align="center">Cada amigo liga a tela e a câmera quando quiser, e todo mundo aparece lado a lado. Sem voz: para isso, já existe o Discord.</p>
 <br>
 
 <p align="center">
-  <img src="docs/img/minha.jpg" width="100%" alt="A aba Minha transmissão: ao vivo, três pessoas vendo e a prévia com a câmera numa bolinha no canto.">
+  <img src="docs/img/n-sala.jpg" width="100%" alt="A sala com quatro amigos lado a lado, a lista de quem está ao vivo e o player da música da sala.">
 </p>
-
-<p align="center"><sub>Sua transmissão: há quanto tempo está ao vivo, quem está vendo e o que chega pros amigos. Cinco jeitos de juntar tela e câmera, num menu de vidro.</sub></p>
-
-<br>
-
-<p align="center">
-  <img src="docs/img/ilha.webp" width="100%" alt="A ilha avisando que um amigo começou a transmitir e depois abrindo com a música tocando e os controles.">
-</p>
-
-<p align="center"><sub>A ilha mostra a música e os avisos da sala com a foto do amigo, e o botão do fone troca a saída de som. Transmitindo, ela fica por cima do jogo, troca de mesa com você e aparece pros amigos junto com a tela. Se você quiser, quem te assiste vê o que você está ouvindo.</sub></p>
-
+<p align="center"><sub>Clique em alguém pra assistir grande, ou solte numa janelinha por cima do jogo. A música da sala toca embaixo da lista.</sub></p>
 <br>
 
 <h2 align="center">Ouçam juntos.</h2>
-
 <p align="center">Toque o seu Spotify e os amigos ouvem a mesma música, ao vivo, no Noir. Eles não precisam de Spotify nem de conta paga.</p>
-
-<p align="center">
-  <img src="docs/img/musica.jpg" width="100%" alt="A aba Música: a capa do disco grande com o player de vidro, a fila do lado com quem pediu cada música e as fotos de quem está ouvindo no topo.">
-</p>
-
-<p align="center"><sub>A capa do que está tocando vira a foto da sala. A fila fica do lado, e qualquer um põe música. No topo aparecem as fotos de quem está ouvindo, com o dono primeiro.</sub></p>
-
 <br>
 
 <p align="center">
-  <img src="docs/img/musica-capa.jpg" width="100%" alt="A mesma sala com o player recolhido numa pílula embaixo da capa, deixando o disco limpo.">
+  <img src="docs/img/n-ouvir.jpg" width="100%" alt="A sala de música: a capa grande, o player, quatro pessoas ouvindo e a fila com quem pediu cada música.">
 </p>
+<p align="center"><sub>A capa vira a sala, a fila fica do lado, qualquer um pede música e o chat mora ali também.</sub></p>
+<br>
 
-<p align="center"><sub>A capa fica limpa, com a letra grande do lado. Os amigos aparecem na lista Amigos: clique pra entrar, ou clique com o botão direito pra pedir pra entrar. Você escolhe quantas pessoas cabem, quem entra direto, a senha e um código fixo. No Discord aparece Ouvindo no Noir Music, com a capa e o botão Ouvir junto. Quem toca e quem ouve podem estar no Mac ou no Windows.</sub></p>
+<p align="center">
+  <img src="docs/img/n-musica.jpg" width="100%" alt="A aba Ouvir junto: as capas do que você ouviu em fileira, Abrir sala e Abrir com essa e as opções da sala.">
+</p>
+<p align="center"><sub>Abra uma sala com a música que quiser e escolha quantas pessoas cabem, se os amigos entram direto e se tem senha.</sub></p>
+<br>
 
+<p align="center">
+  <img src="docs/img/n-perfil.jpg" width="100%" alt="O perfil do Lucas: o nome grande, as horas ouvindo junto, as salas e os amigos.">
+</p>
+<p align="center"><sub>O seu perfil: horas ouvindo junto, salas, amigos, a música do dia e o que você mais ouve. Conecta com o Discord.</sub></p>
+<br>
+
+<h2 align="center">Fora da janela.</h2>
+<p align="center">Você não precisa abrir o Noir pra saber o que está rolando.</p>
+<br>
+
+<p align="center">
+  <img src="docs/img/n-ilha.jpg" width="100%" alt="A ilha do Noir aberta no topo da tela, em vidro, com a capa, a música, os controles e a letra.">
+</p>
+<p align="center"><sub>A ilha no topo: a música, a letra, os avisos e as mensagens, por cima do jogo. Transmitindo, ela vai junto na imagem.</sub></p>
+<br>
+
+<p align="center">
+  <img src="docs/img/n-widget.jpg" width="100%" alt="Dois widgets do Noir na mesa do Mac: um tocando Luz de Garagem com os controles, outro com o Breno ao vivo e o botão Assistir.">
+</p>
+<p align="center"><sub>No Mac, um widget na mesa: a música com voltar, tocar e pular, ou quem está ao vivo, com Assistir.</sub></p>
+<br>
+
+<p align="center">
+  <img src="docs/img/n-painel.jpg" width="100%" alt="O mini player do Noir no canto de baixo da tela, em cima da barra de tarefas, com a capa, o nome da música e os controles.">
+</p>
+<p align="center"><sub>No Windows, trocou a música com o Noir atrás: um mini player de vidro sobe perto do relógio e some sozinho.</sub></p>
 <br>
 
 <p align="center">
@@ -120,6 +98,25 @@
 <br>
 
 <h2 align="center">O que mudou</h2>
+
+<p align="center"><b>27 de novembro de 2026: o Noir de cara nova, e fora da janela</b></p>
+
+<div align="center">
+
+| | |
+|:---|:---|
+| **Início com a capa grande** | A música tocando em tamanho de capa de disco, quem está ao vivo com Entrar do lado e os dois caminhos, Transmitir e Ouvir junto. |
+| **Dock viva** | Tocando alguma coisa, a dock abre um mini player. O Seu perfil mostra a sua foto e um ponto vermelho pulsa quando alguém está ao vivo. |
+| **Transmitir em vitrine** | As telas e janelas numa vitrine, Ver todas em cartões grandes, e a resolução (até 4K) e o fps (até 120) à vista. |
+| **Sala lado a lado** | Todo mundo ao vivo lado a lado, a lista de quem está na sala e a música da sala embaixo. |
+| **Widget no Mac** | Na mesa: quem está ao vivo (com Assistir), a sua sala ou a música tocando, com voltar, tocar e pular. |
+| **Mini player no Windows** | Trocou a música com o Noir atrás: a capa e os controles sobem perto do relógio, em vidro, e somem sozinhos. Dá pra desligar em Ajustes. |
+| **Dock menor** | Mais baixa e lisa: só a aba onde você está mostra o nome, as outras ficam no ícone. |
+| **Um chat só na sala** | O chat da música e o da sala viraram um. Câmera ligada deixa o botão vermelho. |
+| **PiP mais firme** | Cola no mouse sem balançar e tem tamanho máximo. No Windows, a janela sem o fio claro na borda. |
+| **Revisão geral** | Avisos no canto, Novidades no menu do perfil, textos que não passam da borda e animações que entram e saem. |
+
+</div>
 
 <p align="center"><b>19 de novembro de 2026: dois Noirs num só</b></p>
 
@@ -255,4 +252,4 @@
 
 <p align="center">Criado por <a href="https://github.com/licasmp4"><b>licas.mp3</b></a></p>
 
-<p align="center"><sub>Este repositório guarda só os instaladores. Imagens nas telas dos prints: NASA, ESA, CSA e STScI (James Webb, Hubble e Estação Espacial), em domínio público. Pessoas: fotos em domínio público (CC0) do Wikimedia Commons. Apple, macOS e Windows são marcas de seus donos; o Noir não tem ligação com eles.</sub></p>
+<p align="center"><sub>Este repositório guarda só os instaladores. Capas de disco, telas de jogo e nomes de músicas e artistas nos prints: desenhos e nomes inventados pra cá, sem direitos de ninguém.</sub></p>
