@@ -10,7 +10,7 @@
   <a href="https://github.com/licasmp4/Noir-downloads/releases/download/windows/Noir-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-windows-escuro.svg"><img src="docs/baixar-windows-claro.svg" width="300" alt="Baixar para Windows"></picture></a>
 </p>
 
-<p align="center"><sub>De graça, sem conta e sem cartão. No Android, por enquanto só a música: <a href="https://github.com/licasmp4/Noir-downloads/releases/download/android/Noir-SLT.apk">baixar o APK</a>. &nbsp;·&nbsp; <a href="https://noir-signal.lucasgluiz-9.workers.dev">Site do Noir</a></sub></p>
+<p align="center"><sub>De graça e sem cartão; a conta é opcional. No Android, por enquanto só a música: <a href="https://github.com/licasmp4/Noir-downloads/releases/download/android/Noir-SLT.apk">baixar o APK</a>. &nbsp;·&nbsp; <a href="https://noir-signal.lucasgluiz-9.workers.dev">Site do Noir</a></sub></p>
 
 <br>
 
@@ -69,6 +69,16 @@
 <p align="center"><sub>O seu perfil: horas ouvindo junto, salas, amigos, a música do dia e o que você mais ouve. Conecta com o Discord.</sub></p>
 <br>
 
+<h2 align="center">Uma conta, os dois computadores.</h2>
+<p align="center">Crie a conta uma vez e entre com ela no Mac e no Windows: o mesmo perfil, as mesmas fotos e os mesmos amigos. Esqueceu a senha? O nome e a palavra-chave que você escolheu deixam trocar. A conta é opcional: sem ela, o Noir funciona igual.</p>
+<br>
+
+<p align="center">
+  <img src="docs/img/n-conta.jpg" width="100%" alt="A janela Crie sua conta: à esquerda o cartão do perfil com a foto, o nome e o Mac e o Windows ligados; à direita nome da conta, senha, confirmação e palavra-chave.">
+</p>
+<p align="center"><sub>O seu perfil vai junto: foto, banner, estilo e a lista de amigos.</sub></p>
+<br>
+
 <h2 align="center">Fora da janela.</h2>
 <p align="center">Você não precisa abrir o Noir pra saber o que está rolando.</p>
 <br>
@@ -98,6 +108,28 @@
 <br>
 
 <h2 align="center">O que mudou</h2>
+
+<p align="center"><b>30 de novembro de 2026: uma conta só</b></p>
+
+<div align="center">
+
+| | |
+|:---|:---|
+| **Conta do Noir** | Entre no Mac e no Windows com o mesmo perfil e os mesmos amigos, e fique conectado. A senha e a palavra-chave nunca ficam guardadas. Esqueceu a senha: nome + palavra-chave. Em Ajustes › Perfil › Conta. |
+| **Conquistas e figurinhas** | 12 conquistas grátis no perfil. Cada uma libera uma figurinha da fumacinha do Noir pra mandar no chat, na aba Figurinhas. |
+| **Todo mundo controla** | Uma sala onde qualquer um pula, pausa e mexe na fila. A votação pra pular conta só quem pode votar. |
+| **Câmera no Transmitir** | Escolha qual câmera usar ali mesmo, ao lado da resolução e do fps. |
+| **Horas de Noir** | O perfil mostra, discreto, quanto tempo você passou no Noir. Jogando, o ícone do jogo aparece no canto da sua foto. |
+| **EQ inteligente mais esperto** | Leva em conta o fone ou a caixa que você usa e o volume, e não se engana com a introdução da música. |
+| **Fotos e GIFs até 300 MB** | O Noir diminui sozinho o arquivo, sem perder a animação. |
+| **Fundo que flui** | A sala de música ganha o fundo da capa em movimento, como o Diffuse. |
+| **Troca de música com luz** | A capa nova solta uma onda de luz e um brilho, e o nome entra letra por letra, na ilha e na sala. |
+| **Curtir à vista** | O coração fica ao lado do nome do artista. |
+| **Spotify fora do caminho** | Ao abrir, a janela do Spotify some e a música continua no Noir. No Windows sai até da barra de tarefas. Dá pra desligar em Ajustes. |
+| **Letra sem puxão** | Rolando a letra, ela não te puxa de volta a cada estrofe; volta sozinha depois de 5 s. |
+| **Uma ilha só** | Com o Noir em janela e à vista, a ilha fica dentro do app; minimizou, ela sobe pro topo com mola. |
+
+</div>
 
 <p align="center"><b>27 de novembro de 2026: o Noir de cara nova, e fora da janela</b></p>
 
