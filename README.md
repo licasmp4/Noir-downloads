@@ -15,7 +15,7 @@
 <br>
 
 <p align="center">
-  <img src="docs/img/n-inicio.jpg" width="100%" alt="O Início do Noir: a capa da música tocando bem grande, o boa tarde, os botões Transmitir e Ouvir junto, os amigos ao vivo e o café.">
+  <img src="docs/img/n-inicio.jpg" width="100%" alt="O Início do Noir: a capa da música tocando bem grande, o boa noite, Ouvir junto e Ouvir com Breno, e os amigos na coluna da direita.">
 </p>
 <p align="center"><sub>O Início: a música tocando em tamanho de capa de disco, quem está ao vivo agora e os dois caminhos, Transmitir e Ouvir junto.</sub></p>
 <br>
@@ -33,18 +33,24 @@
 <br>
 
 <p align="center">
-  <img src="docs/img/n-transmitir.jpg" width="100%" alt="A tela Transmitir: a vitrine de telas e janelas, o botão vermelho Começar a transmitir, Só a câmera e as fichas de resolução e fps.">
+  <img src="docs/img/n-transmitir.jpg" width="100%" alt="A tela Transmitir: a vitrine de telas e janelas, o botão Transmitir, Tela e câmera, Só a câmera, Automático e Ver todas.">
 </p>
 <br>
 
-<h2 align="center">Todo mundo ao vivo.</h2>
-<p align="center">Cada amigo liga a tela e a câmera quando quiser, e todo mundo aparece lado a lado. Sem voz: para isso, já existe o Discord.</p>
+<h2 align="center">Uma conversa de verdade.</h2>
+<p align="center">Voz, tela, câmera e música na mesma sala. Cada um liga o que quiser e todo mundo aparece lado a lado. Dê um nome pra sala clicando no título, chame um amigo com um toque ou abra com código pra quem ainda não é seu amigo.</p>
 <br>
 
 <p align="center">
-  <img src="docs/img/n-sala.jpg" width="100%" alt="A sala com quatro amigos lado a lado, a lista de quem está ao vivo e o player da música da sala.">
+  <img src="docs/img/n-sala.jpg" width="100%" alt="A conversa com quatro amigos lado a lado e a barra com microfone, câmera, tela, Ouvir junto, Chamar e Sair.">
 </p>
-<p align="center"><sub>Clique em alguém pra assistir grande, ou solte numa janelinha por cima do jogo. A música da sala toca embaixo da lista.</sub></p>
+<p align="center"><sub>A barra de baixo tem tudo: microfone, câmera, tela, Ouvir junto e Chamar.</sub></p>
+<br>
+
+<p align="center">
+  <img src="docs/img/n-assistindo.jpg" width="100%" alt="Assistindo a tela do Breno grande, com a sua tela num cantinho e a barra da conversa embaixo.">
+</p>
+<p align="center"><sub>Clique numa tela pra ver grande. O volume sai do alto-falante (com uma barrinha só da música) e a casinha leva pro Início sem desligar.</sub></p>
 <br>
 
 <h2 align="center">Ouçam juntos.</h2>
@@ -58,15 +64,9 @@
 <br>
 
 <p align="center">
-  <img src="docs/img/n-musica.jpg" width="100%" alt="A aba Ouvir junto: as capas do que você ouviu em fileira, Abrir sala e Abrir com essa e as opções da sala.">
-</p>
-<p align="center"><sub>Abra uma sala com a música que quiser e escolha quantas pessoas cabem, se os amigos entram direto e se tem senha.</sub></p>
-<br>
-
-<p align="center">
   <img src="docs/img/n-perfil.jpg" width="100%" alt="O perfil do Lucas: o nome grande, as horas ouvindo junto, as salas e os amigos.">
 </p>
-<p align="center"><sub>O seu perfil: horas ouvindo junto, salas, amigos, a música do dia e o que você mais ouve. Conecta com o Discord.</sub></p>
+<p align="center"><sub>O seu perfil: horas ouvindo junto, salas, amigos, a música do dia e o que você mais ouve. A foto e o banner podem ser vídeo ou GIF de até 8 GB. Conecta com o Discord.</sub></p>
 <br>
 
 <h2 align="center">Uma conta, os dois computadores.</h2>
@@ -83,10 +83,7 @@
 <p align="center">Você não precisa abrir o Noir pra saber o que está rolando.</p>
 <br>
 
-<p align="center">
-  <img src="docs/img/n-ilha.jpg" width="100%" alt="A ilha do Noir aberta no topo da tela, em vidro, com a capa, a música, os controles e a letra.">
-</p>
-<p align="center"><sub>A ilha no topo: a música, a letra, os avisos e as mensagens, por cima do jogo. Transmitindo, ela vai junto na imagem.</sub></p>
+<p align="center">Com o jogo na frente, quem está falando aparece num cantinho da tela e as mensagens chegam em cartões que somem sozinhos.</p>
 <br>
 
 <p align="center">
@@ -108,6 +105,25 @@
 <br>
 
 <h2 align="center">O que mudou</h2>
+
+<p align="center"><b>4 de dezembro de 2026: um lugar pra conversar</b></p>
+
+<div align="center">
+
+| | |
+|:---|:---|
+| **Conversa de verdade** | Voz, tela, câmera e música na mesma sala. Quem está falando ganha a borda e, com o jogo na frente, aparece num cantinho da tela. |
+| **Nome da sala** | Clique no título da conversa e escreva. O nome chega pra todo mundo. |
+| **Chamar e Com código** | Chame um amigo direto da barra (toca pra ele, Atender ou Recusar). Pra quem não é amigo, Criar sala › Com código já abre com o código copiado. |
+| **Início sem desligar** | A casinha no alto da conversa leva pro Início; a pílula Voltar pra conversa traz de volta. |
+| **Volume no lugar certo** | A barra sai do alto-falante quando você passa o mouse; com música, tem uma barrinha só dela. No PiP também. |
+| **Foto e banner em vídeo** | Vídeo (MP4, MOV, WebM…) ou GIF de até 8 GB vira uma animação que repete, com até 60 s, e uma barra mostra o preparo e o envio. Na conversa, a foto só anda quando a pessoa fala. |
+| **Troca de música sem tranco** | O som não breca mais e a letra que saiu apaga devagar enquanto a nova acende. |
+| **Discord à mão** | As duas opções do Discord juntas no alto das Opções da conversa. No Mac, apps de chamada abertos depois também ficam fora do som da tela. |
+| **Chat** | Marcar com @ funciona com o nome da sala, e o chat pode ficar em silêncio (só quem te marca avisa). |
+| **Microfone mais limpo** | Supressão de ruído e um limitador suave, sem estourar quando alguém grita. |
+
+</div>
 
 <p align="center"><b>30 de novembro de 2026: uma conta só</b></p>
 
