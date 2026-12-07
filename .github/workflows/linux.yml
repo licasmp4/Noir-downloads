@@ -44,6 +44,22 @@ jobs:
 
       - uses: Swatinem/rust-cache@v2
 
+      # o FFmpeg do Arch pede tipos da CUDA no hwcontext_cuda.h que a ffmpeg-sys-next não define:
+      # só pra gerar as ligações (o Noir não usa CUDA direto)
+      - name: Tipos da CUDA pro bindgen
+        run: |
+          cat > /tmp/cuda-tipos.h <<'H'
+          typedef struct CUarray_st *CUarray;
+          typedef struct CUmipmappedArray_st *CUmipmappedArray;
+          typedef struct CUextMemory_st *CUexternalMemory;
+          typedef struct CUextSemaphore_st *CUexternalSemaphore;
+          typedef struct CUgraphicsResource_st *CUgraphicsResource;
+          typedef unsigned long long CUdeviceptr;
+          typedef int CUarray_format;
+          typedef struct { unsigned long Width, Height, Depth; CUarray_format Format; unsigned int NumChannels, Flags; } CUDA_ARRAY3D_DESCRIPTOR;
+          H
+          echo "BINDGEN_EXTRA_CLANG_ARGS=-include /tmp/cuda-tipos.h" >> $GITHUB_ENV
+
       - name: Compilar
         run: cargo build -q --release -p telao-win --message-format=short
 
