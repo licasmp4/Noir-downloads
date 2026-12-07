@@ -60,6 +60,15 @@ jobs:
           H
           echo "BINDGEN_EXTRA_CLANG_ARGS=-include /tmp/cuda-tipos.h" >> $GITHUB_ENV
 
+      # a ffmpeg-next 9.0 ainda não conhece o FFmpeg 9.1 do Arch: compila com os cabeçalhos da 9.0.2
+      # (a mesma do Mac); roda com a 9.1 do sistema (mesma versão das bibliotecas)
+      - name: Cabeçalhos do FFmpeg 9.0.2
+        run: |
+          mkdir -p /opt/ff && cd /opt/ff
+          curl -fsSL -o ff.pkg.tar.zst "https://archive.archlinux.org/packages/f/ffmpeg/ffmpeg-2:9.0.2-7-x86_64.pkg.tar.zst"
+          tar --zstd -xf ff.pkg.tar.zst usr/include usr/lib
+          echo "FFMPEG_DIR=/opt/ff/usr" >> $GITHUB_ENV
+
       - name: Compilar
         run: cargo build -q --release -p telao-win --message-format=short
 
