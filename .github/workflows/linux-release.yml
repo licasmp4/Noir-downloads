@@ -1,0 +1,32 @@
+name: Noir Linux release
+
+# Sobe o Noir-Linux.tar.gz de uma compilação do linux.yml no release "linux" (o link do site)
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: "Run do linux.yml"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: noir-linux
+          run-id: ${{ inputs.run }}
+          github-token: ${{ github.token }}
+      - name: Release linux
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          printf 'Noir para Linux (CachyOS, Arch e outros com PipeWire).\n\n%s\n' "$(cat noir-build.txt)" > notas.txt
+          gh release view linux -R $R >/dev/null 2>&1 || gh release create linux -R $R --title "Noir para Linux" --notes-file notas.txt
+          gh release upload linux Noir-Linux.tar.gz -R $R --clobber
+          gh release edit linux -R $R --notes-file notas.txt
