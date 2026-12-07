@@ -8,6 +8,8 @@
   <a href="https://github.com/licasmp4/Noir-downloads/releases/download/mac/Noir.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-mac-escuro.svg"><img src="docs/baixar-mac-claro.svg" width="300" alt="Baixar para Mac"></picture></a>
   &nbsp;&nbsp;
   <a href="https://github.com/licasmp4/Noir-downloads/releases/download/windows/Noir-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-windows-escuro.svg"><img src="docs/baixar-windows-claro.svg" width="300" alt="Baixar para Windows"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/licasmp4/Noir-downloads/releases/download/linux/Noir-Linux.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-linux-escuro.svg"><img src="docs/baixar-linux-claro.svg" width="300" alt="Baixar para Linux"></picture></a>
 </p>
 
 <p align="center"><sub>De graça e sem cartão; a conta é opcional. No Android, por enquanto só a música: <a href="https://github.com/licasmp4/Noir-downloads/releases/download/android/Noir-SLT.apk">baixar o APK</a>. &nbsp;·&nbsp; <a href="https://noir-signal.lucasgluiz-9.workers.dev">Site do Noir</a></sub></p>
@@ -279,17 +281,23 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>Mac</h3>
       Abra o <code>Noir.dmg</code> e arraste o Noir para <b>Aplicativos</b>.<br><br>
       Na primeira vez, o macOS bloqueia o app porque ele ainda não é assinado pela Apple. Tente abrir, depois vá em <b>Ajustes do Sistema › Privacidade e Segurança</b> e clique em <b>Abrir Mesmo Assim</b>. Depois, permita <b>Gravação de Tela e Áudio do Sistema</b>.<br><br>
       <sub>macOS 26 ou mais novo, em Mac com chip Apple.</sub>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>Windows</h3>
       Abra o <code>Noir-Setup.exe</code>. Não pede senha de administrador, e dá pra desinstalar em <b>Configurações › Aplicativos</b>.<br><br>
       Se o Windows avisar que o app é desconhecido, clique em <b>Mais informações › Executar assim mesmo</b>.<br><br>
       <sub>Windows 10 ou 11, 64 bits.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Linux</h3>
+      Extraia o <code>Noir-Linux.tar.gz</code> e rode <code>sh Noir/instalar.sh</code>. O Noir entra no menu de apps, sem senha de administrador. Pra tirar: <code>sh ~/.local/share/noir/instalar.sh --remover</code>.<br><br>
+      Na primeira transmissão, o sistema pergunta qual tela ou janela mostrar.<br><br>
+      <sub>Feito no CachyOS e no Arch, com PipeWire. Em teste.</sub>
     </td>
   </tr>
 </table>
