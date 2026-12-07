@@ -1,0 +1,85 @@
+name: Noir Linux
+
+# Monta o Noir pra Linux a partir do código (repo privado), só quando o licas manda. Compila
+# dentro do Arch (o mesmo do CachyOS), ligado ao FFmpeg, PipeWire e Opus do sistema.
+# Repo público: os registros são visíveis, então a compilação mostra só o resumo dos erros.
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: "Commit do código"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: noir-linux
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    env:
+      CARGO_TERM_COLOR: never
+      RUSTFLAGS: -Awarnings
+    steps:
+      - name: Ferramentas e bibliotecas do Arch
+        run: |
+          pacman -Syu --noconfirm --needed base-devel git openssh rustup clang cmake pkgconf \
+            ffmpeg pipewire libpipewire opus dbus alsa-lib openssl \
+            libxkbcommon wayland libx11 libxcursor libxrandr libxi mesa
+          rustup default stable
+
+      - uses: actions/checkout@v4
+        with:
+          repository: licasmp4/Noir-compartilhar-tela
+          ref: ${{ inputs.commit }}
+          ssh-key: ${{ secrets.NOIR_CODIGO_SSH }}
+          persist-credentials: false
+
+      - name: Git dentro do contêiner
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Compilar
+        run: cargo build -q --release -p telao-win --message-format=short
+
+      - name: Conferir bibliotecas
+        run: |
+          if ldd target/release/Noir | grep "not found"; then echo "falta biblioteca"; exit 1; fi
+          ldd target/release/Noir | grep -E "avcodec|pipewire|opus|dbus" | sed 's/ (0x.*//'
+
+      - name: Empacotar
+        run: |
+          mkdir -p Noir
+          cp target/release/Noir Noir/
+          strip Noir/Noir
+          cp windows/assets/noir-256.png Noir/noir.png
+          cp windows/linux/instalar.sh windows/linux/noir.desktop Noir/
+          cp windows/assets/OFL-*.txt windows/assets/Phosphor-LICENSE.txt Noir/
+          chmod +x Noir/Noir Noir/instalar.sh
+          tar -czf Noir-Linux.tar.gz Noir
+          echo "noir-build: $(git log -1 --format=%ct)" > noir-build.txt
+          du -h Noir-Linux.tar.gz
+
+      - name: Testar o instalador
+        run: |
+          useradd -m teste
+          cp Noir-Linux.tar.gz /home/teste/ && chown teste /home/teste/Noir-Linux.tar.gz
+          su teste -c 'cd ~ && tar xzf Noir-Linux.tar.gz && sh Noir/instalar.sh'
+          test -x /home/teste/.local/share/noir/Noir || { echo "não instalou"; exit 1; }
+          grep -q "/home/teste/.local/share/noir/Noir %u" /home/teste/.local/share/applications/noir.desktop || { echo "atalho errado"; exit 1; }
+          su teste -c 'sh ~/.local/share/noir/instalar.sh --remover'
+          test ! -e /home/teste/.local/share/noir || { echo "não removeu"; exit 1; }
+          echo "instalar e remover: ok"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: noir-linux
+          retention-days: 3
+          path: |
+            Noir-Linux.tar.gz
+            noir-build.txt
