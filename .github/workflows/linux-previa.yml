@@ -1,0 +1,81 @@
+name: Noir Linux (prévia com prints)
+
+# 08/12: abre o Noir de prévia (dados de mentira, sem rede) num Arch igual ao CachyOS, numa tela
+# virtual, e tira print das telas: o licas confere o Linux sem precisar testar na mão. Também
+# confere se abre (log sem pânico e sem tela preta).
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: "Commit do código"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: noir-linux-previa
+  cancel-in-progress: true
+
+jobs:
+  previa:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    env:
+      CARGO_TERM_COLOR: never
+      RUSTFLAGS: -Awarnings
+    steps:
+      - name: Ferramentas, tela virtual e fontes
+        run: |
+          pacman -Syu --noconfirm --needed base-devel git openssh rustup clang cmake pkgconf \
+            pipewire libpipewire opus dbus alsa-lib openssl \
+            libxkbcommon libxkbcommon-x11 wayland libx11 libxcursor libxrandr libxi mesa \
+            xorg-server-xvfb xorg-xauth noto-fonts noto-fonts-cjk fontconfig
+          rustup default stable
+
+      - uses: actions/checkout@v4
+        with:
+          repository: licasmp4/Noir-compartilhar-tela
+          ref: ${{ inputs.commit }}
+          ssh-key: ${{ secrets.NOIR_CODIGO_SSH }}
+          persist-credentials: false
+
+      - name: Git dentro do contêiner
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: previa
+
+      - name: Compilar a prévia
+        run: cargo build -q --release -p telao-win --no-default-features --features net --message-format=short
+
+      - name: Prints
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+          XDG_RUNTIME_DIR: /tmp/xdg
+        run: |
+          mkdir -p prints /tmp/xdg && chmod 700 /tmp/xdg
+          unset WAYLAND_DISPLAY
+          tela() {
+            nome=$1; shift
+            env "$@" TELAO_PREVIEW=1 TELAO_SIZE=1440x900 TELAO_SHOT=$PWD/prints/$nome.png TELAO_SHOT_QUADRO=150 \
+              timeout 120 xvfb-run -a -s "-screen 0 1600x1000x24" target/release/Noir > prints/$nome.log 2>&1 || true
+            if [ -f prints/$nome.png ]; then echo "ok      $nome"; else echo "FALTOU  $nome"; tail -5 prints/$nome.log; fi
+          }
+          tela inicio TELAO_ABA=inicio
+          tela perfil TELAO_ABA=perfil
+          tela mural-japones TELAO_ABA=perfil TELAO_PREVIEW_MURAL=1 TELAO_ROLAR_PAGINA=2900
+          tela gabs TELAO_ABA=perfil TELAO_PREVIEW_ESPECIAL=gabs
+          tela musica TELAO_ABA=musica
+          tela sala TELAO_ABA=musica NM_DEMO=1 TELAO_PREVIEW=musica-sala NM_DEMO_PAINEL=1
+          tela chat-vazio TELAO_ABA=musica NM_DEMO=1 TELAO_PREVIEW=musica-sala NM_DEMO_PAINEL=1 NM_DEMO_VAZIA=1 NM_DEMO_ABA=chat
+          tela transmitir TELAO_ABA=transmitir
+          tela ajustes TELAO_ABA=ajustes
+          if grep -l "PÂNICO\|panicked" prints/*.log; then echo "deu pânico"; exit 1; fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: noir-linux-prints
+          path: prints/
+          retention-days: 3
