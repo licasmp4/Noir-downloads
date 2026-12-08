@@ -54,6 +54,7 @@ jobs:
         env:
           LIBGL_ALWAYS_SOFTWARE: "1"
           XDG_RUNTIME_DIR: /tmp/xdg
+          LANG: pt_BR.UTF-8
         run: |
           mkdir -p prints /tmp/xdg && chmod 700 /tmp/xdg
           unset WAYLAND_DISPLAY
@@ -65,13 +66,14 @@ jobs:
           }
           tela inicio TELAO_ABA=inicio
           tela perfil TELAO_ABA=perfil
-          tela mural-japones TELAO_ABA=perfil TELAO_PREVIEW_MURAL=1 TELAO_ROLAR_PAGINA=2900
+          tela mural-japones TELAO_ABA=perfil TELAO_PREVIEW_MURAL=1 TELAO_ROLAR_PAGINA=700
+          tela mural-japones-2 TELAO_ABA=perfil TELAO_PREVIEW_MURAL=1 TELAO_ROLAR_PAGINA=1100
           tela gabs TELAO_ABA=perfil TELAO_PREVIEW_ESPECIAL=gabs
           tela musica TELAO_ABA=musica
           tela sala TELAO_ABA=musica NM_DEMO=1 TELAO_PREVIEW=musica-sala NM_DEMO_PAINEL=1
           tela chat-vazio TELAO_ABA=musica NM_DEMO=1 TELAO_PREVIEW=musica-sala NM_DEMO_PAINEL=1 NM_DEMO_VAZIA=1 NM_DEMO_ABA=chat
           tela transmitir TELAO_ABA=transmitir
-          tela ajustes TELAO_ABA=ajustes
+          tela sobre TELAO_ABA=sobre
           if grep -l "PÂNICO\|panicked" prints/*.log; then echo "deu pânico"; exit 1; fi
 
       - uses: actions/upload-artifact@v4
