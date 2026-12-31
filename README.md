@@ -1,112 +1,151 @@
 <p align="center">
-  <img src="docs/heroi.svg" width="100%" alt="Noir S.L.T. Sua tela e sua câmera, quase sem atraso. Roda no macOS e no Windows.">
+  <img src="docs/heroi.svg" width="100%" alt="Baixe o Noir. A sua tela e a sua música, na sala dos amigos. Para macOS, Windows, Linux e Android.">
+</p>
+
+<p align="center">
+  <a href="https://github.com/licasmp4/Noir-downloads/releases/download/mac/Noir.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-mac-escuro.svg"><img src="docs/baixar-mac-claro.svg" width="270" alt="Baixar para Mac"></picture></a>
+  &nbsp;
+  <a href="https://github.com/licasmp4/Noir-downloads/releases/download/windows/Noir-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-windows-escuro.svg"><img src="docs/baixar-windows-claro.svg" width="270" alt="Baixar para Windows"></picture></a>
+  &nbsp;
+  <a href="https://github.com/licasmp4/Noir-downloads/releases/download/linux/Noir-Linux.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-linux-escuro.svg"><img src="docs/baixar-linux-claro.svg" width="270" alt="Baixar para Linux"></picture></a>
+</p>
+
+<p align="center">
+  <a href="#instalar">Instalar</a> &nbsp;·&nbsp; <a href="#o-que-há-de-novo">Novidades</a> &nbsp;·&nbsp; <a href="https://github.com/licasmp4/Noir-downloads/releases/download/android/Noir-SLT.apk">Android</a> &nbsp;·&nbsp; <a href="https://noir-signal.lucasgluiz-9.workers.dev">Site</a>
 </p>
 
 <br>
 
 <p align="center">
-  <a href="https://github.com/licasmp4/Noir-downloads/releases/download/mac/Noir.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-mac-escuro.svg"><img src="docs/baixar-mac-claro.svg" width="300" alt="Baixar para Mac"></picture></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/licasmp4/Noir-downloads/releases/download/windows/Noir-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-windows-escuro.svg"><img src="docs/baixar-windows-claro.svg" width="300" alt="Baixar para Windows"></picture></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/licasmp4/Noir-downloads/releases/download/linux/Noir-Linux.tar.gz"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/baixar-linux-escuro.svg"><img src="docs/baixar-linux-claro.svg" width="300" alt="Baixar para Linux"></picture></a>
+  <img src="docs/img/n-inicio.jpg" width="100%" alt="O Início do Noir, com a capa da música tocando em tamanho grande e os amigos ao lado.">
 </p>
 
-<p align="center"><sub>De graça e sem cartão; a conta é opcional. No Android, por enquanto só a música: <a href="https://github.com/licasmp4/Noir-downloads/releases/download/android/Noir-SLT.apk">baixar o APK</a>. &nbsp;·&nbsp; <a href="https://noir-signal.lucasgluiz-9.workers.dev">Site do Noir</a></sub></p>
-
 <br>
 
-<p align="center">
-  <img src="docs/img/n-inicio.jpg" width="100%" alt="O Início do Noir: a capa da música tocando bem grande, o boa noite, Ouvir junto e Ouvir com Breno, e os amigos na coluna da direita.">
-</p>
-<p align="center"><sub>O Início: a música tocando em tamanho de capa de disco, quem está ao vivo agora e os dois caminhos, Transmitir e Ouvir junto.</sub></p>
-<br>
-
-<h2 align="center">Três passos e pronto.</h2>
-<br>
+<h2 align="center">Três passos e pronto</h2>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="docs/passos-escuro.svg"><img src="docs/passos-claro.svg" width="100%" alt="1. Crie uma sala. 2. Mande o código. 3. Seu amigo cola o código e entra, sem VPN e sem abrir porta no modem."></picture>
 </p>
+
 <br>
 
-<h2 align="center">Escolha o que mostrar.</h2>
-<p align="center">As telas e as janelas abertas ficam numa vitrine: a do meio é a que vai. A resolução e o fps ficam ali mesmo, de 720p a 4K e de 30 a 120 fps, ou no Auto. Ver todas abre tudo em cartões grandes.</p>
-<br>
+<h2 align="center">Mostre a tela</h2>
+<p align="center">Escolha uma tela ou só a janela do jogo, de 720p a 4K e de 30 a 120 fps. No Automático, o Noir mede a internet e decide por você.</p>
 
 <p align="center">
-  <img src="docs/img/n-transmitir.jpg" width="100%" alt="A tela Transmitir: a vitrine de telas e janelas, o botão Transmitir, Tela e câmera, Só a câmera, Automático e Ver todas.">
+  <img src="docs/img/n-transmitir.jpg" width="100%" alt="A tela Transmitir, com a vitrine de telas e janelas e o botão Transmitir.">
 </p>
+<p align="center"><sub>As telas e janelas abertas ficam numa vitrine. A do meio é a que vai.</sub></p>
+
 <br>
 
-<h2 align="center">Uma conversa de verdade.</h2>
-<p align="center">Voz, tela, câmera e música na mesma sala. Cada um liga o que quiser e todo mundo aparece lado a lado. Dê um nome pra sala clicando no título, chame um amigo com um toque ou abra com código pra quem ainda não é seu amigo.</p>
-<br>
+<h2 align="center">Ouçam juntos</h2>
+<p align="center">Toque uma música e a sala inteira ouve, ao vivo. Quem entra não precisa de Spotify nem de conta paga.</p>
 
 <p align="center">
-  <img src="docs/img/n-sala.jpg" width="100%" alt="A conversa com quatro amigos lado a lado e a barra com microfone, câmera, tela, Ouvir junto, Chamar e Sair.">
+  <img src="docs/img/n-ouvir.jpg" width="100%" alt="A sala de música, com a capa grande, a letra sincronizada e a fila.">
 </p>
-<p align="center"><sub>A barra de baixo tem tudo: microfone, câmera, tela, Ouvir junto e Chamar.</sub></p>
+<p align="center"><sub>A letra acompanha a música, e qualquer um pode pedir a próxima.</sub></p>
+
 <br>
 
+<h2 align="center">Um perfil que é seu</h2>
+<p align="center">Foto e banner em vídeo ou GIF, a música do dia, o que você mais ouve e as horas com cada amigo.</p>
+
 <p align="center">
-  <img src="docs/img/n-assistindo.jpg" width="100%" alt="Assistindo a tela do Breno grande, com a sua tela num cantinho e a barra da conversa embaixo.">
+  <img src="docs/img/n-perfil.jpg" width="100%" alt="O perfil do Lucas, com o nome grande, a música que está tocando e os amigos.">
 </p>
-<p align="center"><sub>Clique numa tela pra ver grande. O volume sai do alto-falante (com uma barrinha só da música) e a casinha leva pro Início sem desligar.</sub></p>
+<p align="center"><sub>A conta é opcional. Com ela, o perfil e os amigos vão com você para qualquer computador.</sub></p>
+
 <br>
 
-<h2 align="center">Ouçam juntos.</h2>
-<p align="center">Toque o seu Spotify e os amigos ouvem a mesma música, ao vivo, no Noir. Eles não precisam de Spotify nem de conta paga.</p>
-<br>
+<h2 align="center">Por perto, mesmo fora da janela</h2>
 
-<p align="center">
-  <img src="docs/img/n-ouvir.jpg" width="100%" alt="A sala de música: a capa grande, o player, quatro pessoas ouvindo e a fila com quem pediu cada música.">
-</p>
-<p align="center"><sub>A capa vira a sala, a fila fica do lado, qualquer um pede música e o chat mora ali também.</sub></p>
-<br>
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/img/n-painel.jpg" alt="O mini player do Noir no canto da tela do Windows."><br><b>Mini player no Windows</b><br><sub>Trocou a música, ele sobe perto do relógio e some sozinho.</sub></td>
+    <td width="50%" valign="top"><img src="docs/img/n-widget.jpg" alt="Dois widgets do Noir na mesa do Mac."><br><b>Widget no Mac</b><br><sub>A música que toca ou quem está ao vivo, direto na mesa.</sub></td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="docs/img/n-perfil.jpg" width="100%" alt="O perfil do Lucas: o nome grande, as horas ouvindo junto, as salas e os amigos.">
-</p>
-<p align="center"><sub>O seu perfil: horas ouvindo junto, salas, amigos, a música do dia e o que você mais ouve. A foto e o banner podem ser vídeo ou GIF de até 8 GB. Conecta com o Discord.</sub></p>
-<br>
-
-<h2 align="center">Uma conta, os dois computadores.</h2>
-<p align="center">Crie a conta uma vez e entre com ela no Mac e no Windows: o mesmo perfil, as mesmas fotos e os mesmos amigos. Esqueceu a senha? O nome e a palavra-chave que você escolheu deixam trocar. A conta é opcional: sem ela, o Noir funciona igual.</p>
 <br>
 
 <p align="center">
-  <img src="docs/img/n-conta.jpg" width="100%" alt="A janela Crie sua conta: à esquerda o cartão do perfil com a foto, o nome e o Mac e o Windows ligados; à direita nome da conta, senha, confirmação e palavra-chave.">
-</p>
-<p align="center"><sub>O seu perfil vai junto: foto, banner, estilo e a lista de amigos.</sub></p>
-<br>
-
-<h2 align="center">Fora da janela.</h2>
-<p align="center">Você não precisa abrir o Noir pra saber o que está rolando.</p>
-<br>
-
-<p align="center">Com o jogo na frente, quem está falando aparece num cantinho da tela e as mensagens chegam em cartões que somem sozinhos.</p>
-<br>
-
-<p align="center">
-  <img src="docs/img/n-widget.jpg" width="100%" alt="Dois widgets do Noir na mesa do Mac: um tocando Luz de Garagem com os controles, outro com o Breno ao vivo e o botão Assistir.">
-</p>
-<p align="center"><sub>No Mac, um widget na mesa: a música com voltar, tocar e pular, ou quem está ao vivo, com Assistir.</sub></p>
-<br>
-
-<p align="center">
-  <img src="docs/img/n-painel.jpg" width="100%" alt="O mini player do Noir no canto de baixo da tela, em cima da barra de tarefas, com a capa, o nome da música e os controles.">
-</p>
-<p align="center"><sub>No Windows, trocou a música com o Noir atrás: um mini player de vidro sobe perto do relógio e some sozinho.</sub></p>
-<br>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/recursos-escuro.svg"><img src="docs/recursos-claro.svg" width="100%" alt="Até 4K a 120 fps. Tela e câmera de todo mundo ao mesmo tempo. Sem o Discord. Direto entre os PCs. Vários picture in picture. Entra só com o código."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/recursos-escuro.svg"><img src="docs/recursos-claro.svg" width="100%" alt="Até 4K a 120 fps. Ouvir junto. Discord de fora. Direto entre os PCs. Janelinhas. Só com o código."></picture>
 </p>
 
 <br>
 
-<h2 align="center">O que mudou</h2>
+<h2 align="center">Instalar</h2>
+<p align="center">De graça, sem cartão e com tudo liberado.</p>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Mac</h3>
+      <b>1.</b> Abra o <code>Noir.dmg</code> e arraste o Noir para <b>Aplicativos</b>.<br><br>
+      <b>2.</b> Abra uma vez. O macOS vai bloquear, porque o app ainda não é assinado pela Apple.<br><br>
+      <b>3.</b> Em <b>Ajustes do Sistema › Privacidade e Segurança</b>, clique em <b>Abrir Mesmo Assim</b>.<br><br>
+      <b>4.</b> Permita <b>Gravação de Tela e Áudio do Sistema</b>.<br><br>
+      <sub>macOS 26 ou mais novo, com chip Apple.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Windows</h3>
+      <b>1.</b> Abra o <code>Noir-Setup.exe</code>. Não pede senha de administrador.<br><br>
+      <b>2.</b> Se o Windows disser que não conhece o app, clique em <b>Mais informações › Executar assim mesmo</b>.<br><br>
+      Para tirar: <b>Configurações › Aplicativos</b>.<br><br>
+      <sub>Windows 10 ou 11, 64 bits.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Linux <sub>em teste</sub></h3>
+      <b>1.</b> Extraia o <code>Noir-Linux.tar.gz</code>.<br><br>
+      <b>2.</b> Rode <code>sh Noir/instalar.sh</code>. O Noir entra no menu de apps, sem senha de administrador.<br><br>
+      Para tirar: <code>sh ~/.local/share/noir/instalar.sh --remover</code><br><br>
+      <sub>Feito no CachyOS e no Arch, com PipeWire, em Wayland ou X11.</sub>
+    </td>
+  </tr>
+</table>
+
+> [!TIP]
+> **Já tem o Noir?** Não precisa baixar de novo. Clique em **Atualizar** quando o botão aparecer, ou vá em **Ajustes › Geral › Procurar atualização**.
+
+<sub>**Android:** por enquanto, só a música. [Baixe o APK](https://github.com/licasmp4/Noir-downloads/releases/download/android/Noir-SLT.apk) no celular e permita instalar de fora da loja. Android 8 ou mais novo.</sub>
+
+<br>
+
+<h2 align="center">O que há de novo</h2>
+<p align="center">Dezembro foi o mês em que o Noir mudou de cara.</p>
+
+### 31 de dezembro · Tudo no lugar
+
+| | |
+|:---|:---|
+| **Amigos sempre à vista** | A barra de amigos não some mais ao rolar um perfil, e volta na hora quando o mouse chega nela. |
+| **720p a 30 fps** | A opção mais leve agora está na lista de qualidade, a um clique. |
+| **Escolha sem cortes** | Com o painel da sala aberto, a janela escolhida para transmitir aparece inteira. |
+| **Automático à mão** | Com várias telas lado a lado, a chave da qualidade não fica mais atrás dos botões da janela do Windows. |
+| **Volume só seu** | No Windows, mexer no volume de quem toca não muda mais o som dos amigos. |
+
+### Ao longo de dezembro
+
+| | |
+|:---|:---|
+| **Tudo em vidro** | A dock, os botões e os avisos ganharam o mesmo vidro, e abrem com mola. |
+| **Ouvir junto de ponta a ponta** | A capa ocupa a sala, a fila ganhou vida e a letra abre ao lado. |
+| **Tela de cinema** | O vídeo toma a janela inteira, e o resto some com o mouse parado. |
+| **Imagem que se recupera** | A conexão que oscila não derruba mais a transmissão, e a qualidade volta sozinha. |
+| **Até 30 Mbps** | 1080p a 60 fps mais firme quando a internet de todos aguenta. |
+| **Perfil com história** | As 4 de sempre, a sequência de dias, nove conquistas e o quanto você combina com cada amigo. |
+| **Spotify, Apple Music ou os dois** | Você escolhe de onde vem a música. |
+| **Recados traduzidos** | Um clique e o recado em outra língua aparece em português. |
+| **Noir no Linux** | Transmitir a tela com o som e ouvir junto, no CachyOS, no Arch e em outros. |
+| **Só tela e música** | A voz saiu do Noir: converse no Discord, que fica de fora da transmissão. |
+
+<details>
+<summary><b>Novidades anteriores, de 12 de novembro a 4 de dezembro</b></summary>
+
+<br>
 
 <p align="center"><b>4 de dezembro de 2026: um lugar pra conversar</b></p>
 
@@ -275,37 +314,50 @@
 
 </details>
 
-<br>
-
-<h2 align="center">Instalar</h2>
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>Mac</h3>
-      Abra o <code>Noir.dmg</code> e arraste o Noir para <b>Aplicativos</b>.<br><br>
-      Na primeira vez, o macOS bloqueia o app porque ele ainda não é assinado pela Apple. Tente abrir, depois vá em <b>Ajustes do Sistema › Privacidade e Segurança</b> e clique em <b>Abrir Mesmo Assim</b>. Depois, permita <b>Gravação de Tela e Áudio do Sistema</b>.<br><br>
-      <sub>macOS 26 ou mais novo, em Mac com chip Apple.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Windows</h3>
-      Abra o <code>Noir-Setup.exe</code>. Não pede senha de administrador, e dá pra desinstalar em <b>Configurações › Aplicativos</b>.<br><br>
-      Se o Windows avisar que o app é desconhecido, clique em <b>Mais informações › Executar assim mesmo</b>.<br><br>
-      <sub>Windows 10 ou 11, 64 bits.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Linux</h3>
-      Extraia o <code>Noir-Linux.tar.gz</code> e rode <code>sh Noir/instalar.sh</code>. O Noir entra no menu de apps, sem senha de administrador. Pra tirar: <code>sh ~/.local/share/noir/instalar.sh --remover</code>.<br><br>
-      Na primeira transmissão, o sistema pergunta qual tela ou janela mostrar.<br><br>
-      <sub>Feito no CachyOS e no Arch, com PipeWire. Em teste.</sub>
-    </td>
-  </tr>
-</table>
-
-**Atualizar:** não precisa baixar de novo. No app, **Ajustes › Geral › Procurar atualização** baixa e instala a versão nova.
+</details>
 
 <br>
 
-<p align="center">Criado por <a href="https://github.com/licasmp4"><b>licas.mp3</b></a></p>
+<h2 align="center">Perguntas rápidas</h2>
 
-<p align="center"><sub>Este repositório guarda só os instaladores. Capas de disco, telas de jogo e nomes de músicas e artistas nos prints: desenhos e nomes inventados pra cá, sem direitos de ninguém.</sub></p>
+<details>
+<summary><b>É de graça mesmo?</b></summary>
+
+<br>
+
+Sim, com tudo liberado: sem teste, sem chave e sem cartão. Quem quiser ajudar pode pagar um café pelo [site](https://noir-signal.lucasgluiz-9.workers.dev), e isso não muda nada no app.
+
+</details>
+
+<details>
+<summary><b>Preciso criar conta?</b></summary>
+
+<br>
+
+Não. A conta só serve para levar o mesmo perfil e os mesmos amigos para outro computador.
+
+</details>
+
+<details>
+<summary><b>O vídeo passa por algum servidor?</b></summary>
+
+<br>
+
+O servidor só apresenta os computadores. Vídeo e som vão direto de um para o outro. Se a rede de alguém não permitir, passam criptografados por um retransmissor.
+
+</details>
+
+<details>
+<summary><b>Por que o sistema avisa que não conhece o app?</b></summary>
+
+<br>
+
+Porque o Noir ainda não paga a assinatura da Apple e da Microsoft. Baixe sempre por esta página ou pelo site.
+
+</details>
+
+<br>
+
+<p align="center">Criado por <a href="https://github.com/licasmp4"><b>licas.mp3</b></a>, com <a href="https://github.com/G4bsmp2"><b>Gabs</b></a></p>
+
+<p align="center"><sub>Este repositório guarda só os instaladores.</sub><br><sub>Os prints são de 4 de dezembro de 2026; detalhes do visual mudaram depois. Capas, telas e nomes de músicas e artistas neles foram inventados para cá.</sub></p>
