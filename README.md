@@ -122,6 +122,7 @@
 | | |
 |:---|:---|
 | **Amigos sempre à vista** | A barra de amigos não some mais ao rolar um perfil, e volta na hora quando o mouse chega nela. |
+| **Perfil em janela pequena** | Os botões ficam em cima e o nome embaixo, sem um cobrir o outro. |
 | **720p a 30 fps** | A opção mais leve agora está na lista de qualidade, a um clique. |
 | **Escolha sem cortes** | Com o painel da sala aberto, a janela escolhida para transmitir aparece inteira. |
 | **Só a bolinha** | Transmitindo no Windows, o aviso no canto da tela é só o ponto vermelho, sem moldura em volta. |
