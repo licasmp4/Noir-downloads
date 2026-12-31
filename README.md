@@ -124,6 +124,7 @@
 | **Amigos sempre à vista** | A barra de amigos não some mais ao rolar um perfil, e volta na hora quando o mouse chega nela. |
 | **720p a 30 fps** | A opção mais leve agora está na lista de qualidade, a um clique. |
 | **Escolha sem cortes** | Com o painel da sala aberto, a janela escolhida para transmitir aparece inteira. |
+| **Só a bolinha** | Transmitindo no Windows, o aviso no canto da tela é só o ponto vermelho, sem moldura em volta. |
 | **Automático à mão** | Com várias telas lado a lado, a chave da qualidade não fica mais atrás dos botões da janela do Windows. |
 | **Volume só seu** | No Windows, mexer no volume de quem toca não muda mais o som dos amigos. |
 
